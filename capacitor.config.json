@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.dailyaccounts",
+  "appName": "دفتر الحسابات",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
