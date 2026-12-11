@@ -1,8 +1,5 @@
 {
-  "appId": "com.example.dailyaccounts",
-  "appName": "دفتر الحسابات",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
+  "appId": "com.yemen.qat.plotaccounts",
+  "appName": " حسابات القات والجربة",
+  "webDir": "www"
 }
